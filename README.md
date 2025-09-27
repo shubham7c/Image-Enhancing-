@@ -27,3 +27,4 @@ This project is an **MVP Image Enhancer**: React frontend + FastAPI backend.
 - This starter uses plain CSS for theme (sky + black + glow). No Tailwind to keep setup simple.
 "# Image-Enhancing-" 
 "# Image-Enhancing-" 
+"# Image-Enhancing-" 
