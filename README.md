@@ -25,3 +25,4 @@ This project is an **MVP Image Enhancer**: React frontend + FastAPI backend.
 ## Notes
 - Backend runs in `dev` mode by default (no external API). To integrate Replicate/HuggingFace later, set `ENHANCE_MODE` env var.
 - This starter uses plain CSS for theme (sky + black + glow). No Tailwind to keep setup simple.
+"# Image-Enhancing-" 
